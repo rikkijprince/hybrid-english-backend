@@ -1,6 +1,6 @@
-_site
-.sass-cache
-.jekyll-cache
-.jekyll-metadata
-vendor
+__pycache__/
+*.pyc
+.env
 secrets.json
+data.db
+booking_store.json
